@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "apps": [
   {
    "id": "com.gvwwebstudio.twentynine",
@@ -77,22 +77,6 @@
    ]
   },
   {
-   "id": "com.gvwwebstudio.prayertimes",
-   "title": "Salah Lite: Prayer Times Qibla",
-   "short": "Accurate offline prayer times, Qibla compass, tasbih and widget.",
-   "icon": "https://play-lh.googleusercontent.com/xY4krw_GbSzyXmhf8yk7hXZw7soKrvBMruD2I--0-2vTWCT7EYZzscgpQkptF8VdU8cMIgHZjHXtHnMaXA9Dvg=s128",
-   "genre": "LIFESTYLE",
-   "game": false,
-   "topics": [
-    "islamic",
-    "prayer"
-   ],
-   "langs": [
-    "bn",
-    "en"
-   ]
-  },
-  {
    "id": "com.gvwwebstudio.iftarsehri",
    "title": "Sehri Iftar Alarm & Namaz Time",
    "short": "Sehri & iftar times for your place, with alarms before iftar and sehri ends.",
@@ -148,6 +132,19 @@
    "topics": [
     "traditional"
    ],
+   "langs": [
+    "bn",
+    "en"
+   ]
+  },
+  {
+   "id": "com.gvwwebstudio.nirapoddhaka",
+   "title": "নিরাপদ ঢাকা: সিকিউরিটি ম্যাপ",
+   "short": "How safe is any area of ​​Dhaka when — check before renting a house, commuting, and walking around at night",
+   "icon": "https://play-lh.googleusercontent.com/JfiX1B-2I5h4oBSUcLIvwQSJmqxtyDki3AG-z0nBwdK3QjUdyu5QNiwTvvPenNkrOszRP8Qi2QDf-XhOBacv=s128",
+   "genre": "MAPS_AND_NAVIGATION",
+   "game": false,
+   "topics": [],
    "langs": [
     "bn",
     "en"
