@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "apps": [
   {
    "id": "com.gvwwebstudio.twentynine",
@@ -34,7 +34,7 @@
   {
    "id": "com.habiganjapp.amaderhabiganjapps",
    "title": "Amader Habiganj - Habiganj App",
-   "short": "Habiganj directory: emergency numbers, hospitals, bus, news, market & tuition",
+   "short": "Habiganj house rent, tuition, blood donors, share ride, emergency numbers & news",
    "icon": "https://play-lh.googleusercontent.com/txJfMtGB5vE1VlRSJH9YYWj0Me6wfead6Skc6iJmYsunOKmteWd3YAlgkdRSZWb89rHXIv_SYrjGUPyNYc4BiQ=s128",
    "genre": "BOOKS_AND_REFERENCE",
    "game": false,
@@ -64,15 +64,26 @@
    ]
   },
   {
+   "id": "com.gvwwebstudio.nirapoddhaka",
+   "title": "Nirapod Dhaka: Safety Map",
+   "short": "Dhaka crime & safety map: live mugging, gang & police reports by area and time",
+   "icon": "https://play-lh.googleusercontent.com/JfiX1B-2I5h4oBSUcLIvwQSJmqxtyDki3AG-z0nBwdK3QjUdyu5QNiwTvvPenNkrOszRP8Qi2QDf-XhOBacv=s128",
+   "genre": "MAPS_AND_NAVIGATION",
+   "game": false,
+   "topics": [],
+   "langs": [
+    "en"
+   ]
+  },
+  {
    "id": "com.gvwwebstudio.raillivebd",
    "title": "Rail Live BD - Train Tracker",
-   "short": "Live Bangladesh Railway train location, delay and arrival time at your station",
+   "short": "Bangladesh train live location, schedule, delay & arrival time at your station",
    "icon": "https://play-lh.googleusercontent.com/blWyd3Cnamw0MwJxBZfNw2dDOKDiI1G8L0iwemguY3wrxlw-XNVPFy6gqGgzesWP_BZ2qxCR5xBI9O-Cm-D_AQ=s128",
    "genre": "TRAVEL_AND_LOCAL",
    "game": false,
    "topics": [],
    "langs": [
-    "bn",
     "en"
    ]
   },
@@ -93,8 +104,8 @@
   },
   {
    "id": "com.gvwwebstudio.tuitionbd",
-   "title": "Tuitioni: Tuition & Tutor BD",
-   "short": "Find tuition jobs & home tutors in Dhaka, Bangladesh.",
+   "title": "Tuitioni: Tuition & Home Tutor",
+   "short": "Find tuition jobs & home tutors in Dhaka & all Bangladesh — no media fee",
    "icon": "https://play-lh.googleusercontent.com/oVC_PPYIKz3N9aKo2BMf1btiMFo5IJ-S7PRCCYHFNt2CHwfoHRz4TSm0VxJV5ej7q9icgFJnOV974iBF-M6e=s128",
    "genre": "EDUCATION",
    "game": false,
@@ -125,7 +136,7 @@
   {
    "id": "com.gvwwebstudio.dhakamapper",
    "title": "ঢাকা ম্যাপার: মেট্রো, বাস রুট",
-   "short": "When does the metro close, which bus goes where, how much is the fare — all routes in Dhaka in Bengali",
+   "short": "Metro rail timetables, stations, fares and Dhaka bus routes — all in Bengali, in one app",
    "icon": "https://play-lh.googleusercontent.com/x-O5Vk_1o7zPpeKT__As-lExVqSPmk2LJwdVsREgKpsTiAe4dhLiujNy9kXnF3RmJrYZ-W6pxgCm8gsbIXj-nOw=s128",
    "genre": "MAPS_AND_NAVIGATION",
    "game": false,
@@ -138,22 +149,9 @@
    ]
   },
   {
-   "id": "com.gvwwebstudio.nirapoddhaka",
-   "title": "নিরাপদ ঢাকা: সিকিউরিটি ম্যাপ",
-   "short": "How safe is any area of ​​Dhaka when — check before renting a house, commuting, and walking around at night",
-   "icon": "https://play-lh.googleusercontent.com/JfiX1B-2I5h4oBSUcLIvwQSJmqxtyDki3AG-z0nBwdK3QjUdyu5QNiwTvvPenNkrOszRP8Qi2QDf-XhOBacv=s128",
-   "genre": "MAPS_AND_NAVIGATION",
-   "game": false,
-   "topics": [],
-   "langs": [
-    "bn",
-    "en"
-   ]
-  },
-  {
    "id": "com.gvwwebstudio.seatbhara",
-   "title": "সিট ভাড়া: মেস ও হোস্টেল সিট",
-   "short": "Find mess, hostel, room and sublet seats in Dhaka and across the country, post for free",
+   "title": "বাসা ভাড়া ও সিট ভাড়া: To-Let",
+   "short": "Family/bachelor house, flat, mess and hostel seat rental - all over the country, without brokers",
    "icon": "https://play-lh.googleusercontent.com/OeBluli0XPyoq5XRZNZd0IG6tAW_qkkMby-o1X_pH27nn060v8s405cosE_GiWnI7L2guYSQI3lz-URv89Zy=s128",
    "genre": "HOUSE_AND_HOME",
    "game": false,
