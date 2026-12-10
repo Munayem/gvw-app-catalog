@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "apps": [
   {
    "id": "com.gvwwebstudio.twentynine",
@@ -107,8 +107,8 @@
   {
    "id": "com.gvwwebstudio.tuitionbd",
    "title": "Tuitioni: Tuition & Home Tutor",
-   "short": "Find tuition jobs & home tutors in Dhaka & all Bangladesh — no media fee",
-   "icon": "https://play-lh.googleusercontent.com/oVC_PPYIKz3N9aKo2BMf1btiMFo5IJ-S7PRCCYHFNt2CHwfoHRz4TSm0VxJV5ej7q9icgFJnOV974iBF-M6e=s128",
+   "short": "Find home tutors & tuition jobs in Bangladesh — direct chat, no media fee",
+   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYlAUBNYajKgr3rl9Kb4RI4_eYUXQgNTd4iYegh4hnpD7s88_tqA0YLAqVrcZmLGEDBLp82oAkOOnkZrYAqcjt1I5CBKjE=s128",
    "genre": "EDUCATION",
    "game": false,
    "topics": [
