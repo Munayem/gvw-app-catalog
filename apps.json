@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "apps": [
   {
    "id": "com.gvwwebstudio.twentynine",
@@ -50,10 +50,10 @@
    "shortBn": "কৌশলের খেলায় বাংলার দুর্গ রক্ষা করুন।"
   },
   {
-   "id": "com.gvwwebstudio.ludo",
-   "title": "Ludo Saathi: Offline Ludo",
-   "short": "Offline Ludo with fair dice, smart bots and team mode.",
-   "icon": "https://play-lh.googleusercontent.com/wEwZbTo6z3HmMl03QoCHglGc6DoeOVKEzBU6finBOAzYwWgLk5pN_WzACOtdHBZRsNMQ1ir9gTXFTipHjy6JlA=s128",
+   "id": "com.gvwwebstudio.carromraja",
+   "title": "Carrom Raja: ক্যারম খেলা",
+   "short": "Carrom in Bengali: Play with computer, friends and online, learn carrom step by step",
+   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZIlyiGDangbC-dbsoMj5Iuzjy7I2Q7sR823JGsw4I5MbSpvYPr5DC1NgbOMsIl40HXm9LGuRU0Mt1CTl1P4yizy7js7Q=s128",
    "genre": "GAME_BOARD",
    "game": true,
    "topics": [
