@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "apps": [
   {
    "id": "com.gvwwebstudio.twentynine",
@@ -106,7 +106,7 @@
   },
   {
    "id": "com.gvwwebstudio.tuitionbd",
-   "title": "Tuitioni: Tuition & Home Tutor",
+   "title": "Tuitioni BD by GVW: Home Tutor",
    "short": "Verified home tutors & tuition jobs in Bangladesh — trial class first",
    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYlAUBNYajKgr3rl9Kb4RI4_eYUXQgNTd4iYegh4hnpD7s88_tqA0YLAqVrcZmLGEDBLp82oAkOOnkZrYAqcjt1I5CBKjE=s128",
    "genre": "EDUCATION",
