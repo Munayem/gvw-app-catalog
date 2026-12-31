@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "apps": [
-  {
-   "id": "com.gvwwebstudio.twentynine",
-   "title": "২৯ আড্ডা: টুয়েন্টি নাইন তাস",
-   "short": "Offline 29 Cards: Play with your friend Bot, Hidden Colors, Pairs, Doubles – in Bengali",
-   "icon": "https://play-lh.googleusercontent.com/lOEOLXDT4loplGu_3710gcRNsdKrjlWiliVRZ8KGSVhT8X6Bk20RR5e9wyJ8Jromy-7mV3GLX8fG4xedQFqIPg=s128",
-   "genre": "GAME_CARD",
-   "game": true,
-   "topics": [
-    "card",
-    "traditional",
-    "trick-taking"
-   ],
-   "langs": [
-    "bn",
-    "en"
-   ],
-   "titleBn": "২৯ আড্ডা: টুয়েন্টি নাইন তাস"
-  },
   {
    "id": "com.gvwwebstudio.alltools",
    "title": "All Tools: Torch & Phone Test",
@@ -100,6 +82,18 @@
     "islamic",
     "alarm"
    ],
+   "langs": [
+    "en"
+   ]
+  },
+  {
+   "id": "com.gvwwebstudio.switchcam",
+   "title": "SwitchCam Dual Camera Recorder",
+   "short": "Switch front, back camera & screen while recording.",
+   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYRTuF6RdJrUTO7KCbBUZEkpejZCy4X-c5q_mZjTB4R8OZW1IjniqjD26xjswZHxNGleIqrYwQMaIYFjh4ENYzXEea44e0=s128",
+   "genre": "VIDEO_PLAYERS",
+   "game": false,
+   "topics": [],
    "langs": [
     "en"
    ]
